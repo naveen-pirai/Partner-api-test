@@ -23,7 +23,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${manrope.variable} ${newsreader.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      
+      <body className="min-h-full flex flex-col">
+        {children}
+        
+        
+        <script>window.aichatbotApiKey=&quot;9929ca97-7800-43ef-9d69-a5061617dbf1&quot;; window.aichatbotProviderId=&quot;f9e9c5e4-6d1a-4b8c-8d3f-3f9e9c5e46d1&quot;;</script><script src="https://script.chatlab.com/aichatbot.js" id="9929ca97-7800-43ef-9d69-a5061617dbf1" defer></script>
+        </body>
     </html>
   );
 }
